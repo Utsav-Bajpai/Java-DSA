@@ -918,4 +918,8 @@
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/Utsav-Bajpai/Java-DSA/tree/master/1201-ugly-number-iii) |
+## Database
+|  |
+| ------- |
+| [0181-employees-earning-more-than-their-managers](https://github.com/Utsav-Bajpai/Java-DSA/tree/master/0181-employees-earning-more-than-their-managers) |
 <!---LeetCode Topics End-->
