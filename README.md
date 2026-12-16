@@ -926,4 +926,5 @@
 | [0183-customers-who-never-order](https://github.com/Utsav-Bajpai/Java-DSA/tree/master/0183-customers-who-never-order) |
 | [0511-game-play-analysis-i](https://github.com/Utsav-Bajpai/Java-DSA/tree/master/0511-game-play-analysis-i) |
 | [0586-customer-placing-the-largest-number-of-orders](https://github.com/Utsav-Bajpai/Java-DSA/tree/master/0586-customer-placing-the-largest-number-of-orders) |
+| [0595-big-countries](https://github.com/Utsav-Bajpai/Java-DSA/tree/master/0595-big-countries) |
 <!---LeetCode Topics End-->
