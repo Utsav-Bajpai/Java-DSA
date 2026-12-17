@@ -2,4 +2,4 @@
 select class
 from Courses 
 group by class
-having COUNT(class) >= 5;
+having COUNT(student) >= 5;
