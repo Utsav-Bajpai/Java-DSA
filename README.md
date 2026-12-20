@@ -929,4 +929,5 @@
 | [0595-big-countries](https://github.com/Utsav-Bajpai/Java-DSA/tree/master/0595-big-countries) |
 | [0596-classes-with-at-least-5-students](https://github.com/Utsav-Bajpai/Java-DSA/tree/master/0596-classes-with-at-least-5-students) |
 | [0607-sales-person](https://github.com/Utsav-Bajpai/Java-DSA/tree/master/0607-sales-person) |
+| [0610-triangle-judgement](https://github.com/Utsav-Bajpai/Java-DSA/tree/master/0610-triangle-judgement) |
 <!---LeetCode Topics End-->
